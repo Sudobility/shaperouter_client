@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint/js": "~10.0.1",
         "@sudobility/di": "^1.5.92",
-        "@sudobility/shaperouter_types": "^0.0.32",
+        "@sudobility/shaperouter_types": ">=0.0.32",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/dom": "~10.4.2",
@@ -27,7 +27,7 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/shaperouter_types": "^0.0.32",
+        "@sudobility/shaperouter_types": ">=0.0.32",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
